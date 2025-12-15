@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.item {
+    cursor: pointer;
+    padding: 5px;
+}
+
+.colorA {
+    background-color: #1e90ff;
+    color: white;
+}
+
+.colorB {
+    background-color: #2e2e2e;
+    color: #ffd700;
+}
+
+
+.active1 {
+    background-color: #1e90ff;
+    color: white;
+}
+
+.active2 {
+    background-color: #2e2e2e;
+    color: #ffd700;
+}
+
+img {
+    width: 500px;
+    transition: transform 0.3s;
+}
+
+
+.buttons {
+    margin-top: 10px;
+}
+
+button {
+    padding: 8px 12px;
+    margin-right: 5px;
+    cursor: pointer;
+}

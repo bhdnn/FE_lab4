@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Лабораторна робота №4">
+    <title>Юзько Б.О., ІО-34, ЛР-4, варіант 25</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2 class="item" id="elem1">Юзько Богдан Олександрович</h2>
+
+    <p class="item" id="elem2">16 березня 2006 року, м. Київ.</p>
+
+    <p class="item" id="elem3">Гімназія №32 "Успіх", НТУУ "КПІ".</p>
+
+    <h3 class="item" id="elem4">Мої хобі:</h3>
+
+    <ul class="item" id="elem5">
+        <li>Акваріумістика</li>
+        <li>Тераріумістика</li>
+        <li>Риболовля</li>
+    </ul>
+
+    <h3 class="item" id="elem6">Мої улюблені фільми:</h3>
+
+    <ol class="item" id="elem7">
+        <li>Біжущий по лезу</li>
+        <li>Інтерстеллар</li>
+        <li>Марсіанин</li>
+    </ol>
+
+    <h3 class="item" id="elem8">Моє улюблене місто</h3>
+
+    <p class="item" id="elem9">
+        Київ — найрідніше місто на планеті. Це крайовниче місце сили та натхнення.
+    </p>
+
+    <a href="https://kyivcity.gov.ua/" target="_blank">
+        <div id="imageContainer">
+            <img src="kyiv.jpeg" alt="Kyiv" id="cityImage">
+        </div>
+    </a>
+
+    <div class="buttons">
+        <button onclick="addImage()">Додати</button>
+        <button onclick="zoomIn()">Збільшити</button>
+        <button onclick="zoomOut()">Зменшити</button>
+        <button onclick="removeImage()">Видалити</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
